@@ -1,0 +1,350 @@
+body{
+    margin: 0;
+    font-family: arial, sans-serif;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;   
+    -webkit-box-sizing: border-box;
+    
+    -webkit-font-smoothing: antialiased;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.container{
+    width: 100%;
+    height: 460px;
+    backdrop-filter: blur(7px) saturate(200%);
+    -webkit-backdrop-filter: blur(7px) saturate(200%);
+    background: #e1f6e3;
+}
+.column1{
+    margin-top: 55px;
+    float: left;
+    width: 42%;
+    margin-bottom: 16px;
+    padding: 20px 0px 0px 10%;
+    color: #4db152;
+    font-weight: bold;
+} 
+.column2{
+    margin-top: 26px;
+    float: right;
+    width: 30%;
+    height: auto;
+    padding: 9px 23px;
+}
+.imo {
+    width: 300px;
+    height: 300px;
+}
+.column1 p{
+    color: black;
+    font-size: 15px;
+    padding: 0%;
+   
+}
+.cvvbtn{
+    color:black;
+    text-align: center;
+ padding:8px;
+ border-radius: 20px;
+font-size: 16px;
+display: flex;
+align-items: center;
+}
+
+nav {
+    z-index: 1000;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background: transparent;
+    backdrop-filter: blur(0px); /* Blur effect */
+    padding:  10px 0px;
+    position: relative;
+}
+.logo{ 
+    color: black;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+}
+ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+li{
+    scroll-margin-top: 80px;
+    margin-left: 1.2em;
+}
+li a{ 
+    font-family: "Roboto", sans-serif;
+    color: grey;
+    text-decoration: none;
+    transition: color 2s;
+    padding: 0.5em;
+
+}
+li a:hover {
+    color: black;
+    font-weight: 500;
+    text-decoration: underline #4db152 20%;
+}
+.letscollab{
+    background-color: transparent;
+
+}
+button{
+    cursor: pointer;
+    background-color: white;
+    border: 2px solid skyblue;
+    border-radius: 25px;
+}
+button span{
+    padding: 2px 4px;
+    font-size: 20px;
+}
+.menu-toggle{
+    display: none;
+    font-size: 1.7em;
+    color: #fff;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+h1{
+    font-size: 35px
+}
+.column1 p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: grey;
+    font-weight: normal;
+}
+.container2{
+    display: flex;
+    min-height: 60vh;
+    padding-left: 6vw;
+    padding-right: 6vw;
+}
+.aboutcontainer{
+    width: 43%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1rem;
+    height: 100vh;
+}
+.aboutcontainer h2{
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    color: #4db152;
+    font-size: 2rem;
+    margin: 0 2px;
+}
+.aboutcontainer p{
+    font-family: cursive;
+    color: #333;
+    margin: 3px 0px;
+    font-weight: bold;
+}
+p1{
+    font-family: cursive;
+    color: grey;
+    font-size: 16px;
+}
+
+.educontainer{
+    background-color:white;
+    width: 37%;
+    padding: 2rem 5rem;
+    display: flex;
+    flex-direction: column;
+}
+.edu{
+    display: block;
+    margin-top: 80px;
+}
+.educontainer h2 {
+    margin: 0;
+    font-weight: 500;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    font-size: 30px;
+    color: rgba(0, 0, 0, 0.897);
+}
+.fa-user-graduate{
+    margin: 0px 10px 0px 0px ;
+    color: #4db152;
+    font-size: 23px;
+}
+.educontainer h3{
+    margin: 23px 0px 0px 0px;
+    font-weight: normal;
+}
+.experience{
+    display: block;
+    margin-top: 35px;
+}
+.fa-star{
+    margin: 0px 6px 0px 0px ;
+    color: #141d15;
+    font-size: 23px;
+}
+.basicinfo{
+    margin-top: 2rem;
+}
+.basicinfo p2{
+    color: #4db152;
+    font-weight: bold;
+}
+.myproj h2{
+    text-align: center;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    color: #4db152;
+    font-size: 2rem;
+    margin:4rem 0px 0px 0px;
+}
+
+.card-center{
+    margin: 2rem 1.5rem;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px
+    /*margin: 3rem 0px;
+    justify-content: space-evenly;
+    display: flex;*/
+}
+.myproj p1{
+    display: block;
+    text-align: center;
+}
+.card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 0px;
+  }
+
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .card:hover img {
+    transform: scale(1.1);
+    filter: brightness(60%);
+  }
+
+  .card .text {
+    text-decoration: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5em;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    text-align: center;
+  }
+
+  .card:hover .text {
+    opacity: 1;
+  }
+.card .fa-solid{
+    border: 2px solid transparent;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 4rem;
+    color: #4db152;
+    background-color: lightgreen;
+    margin-left: 37%;
+}
+#me{
+    scroll-margin-top: 80px;
+}
+@media screen and (max-width: 768px) {
+    .logo{
+        font-size: 20px;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+    nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 10px;
+    }
+    ul{
+        padding-top: 150px;
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 3.6em;
+        right: 0px;
+        background: #333;
+        height: 100vh;
+        width: 100%;
+    }
+    ul.active {
+        background-color: #e1f6e3;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        display: flex;
+    }
+    .menu-toggle{
+        margin-left: 54%;
+        color: black;
+        display: block;
+    }
+    li{
+        font-size: 25px;
+        text-align: center;
+        margin: 12px 5%;
+    }
+    .text-block{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+        text-align: center;
+    }
+    .column2{
+      display: none;
+    }
+    .column1{
+        width: 95%;
+    }
+    .container2{
+        display: grid;
+    }
+    .aboutcontainer{
+        width: 100%;
+        height: auto;
+    }
+    .educontainer{
+        width: 84%;
+        padding: 0rem 3rem;
+    }
+    .edu{
+        margin-top: 0;
+    }
+    .letscollab{
+        margin-left: 45px;
+    }
+}
